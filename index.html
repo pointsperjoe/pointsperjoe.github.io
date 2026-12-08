@@ -89,7 +89,8 @@ th{font-size:13px;color:var(--mut);font-weight:600}
 td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 th.n{text-align:right}
 .why{color:var(--mut);font-size:13px}
-@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-top:1px solid var(--rule)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);color:var(--mut)}td.n{text-align:right}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-top:1px solid var(--rule)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);color:var(--mut)}td.n{text-align:right}.stack td:first-child{display:block;padding-bottom:6px}.stack td:first-child::before{content:none}.stack td:first-child b{font-size:15px}}
+.proof{font-size:13px}.proof a{color:inherit;font-weight:600;text-underline-offset:2px;display:inline-block;padding:4px 6px 4px 0}
 .side{display:flex;flex-direction:column;gap:16px}
 .box{border:1px solid var(--rule);border-radius:10px;padding:14px 16px}
 .box h3{margin:0 0 6px;font-size:16px}
@@ -109,7 +110,7 @@ th.n{text-align:right}
 <div class="box">
 <h3>How it's graded</h3>
 <ul>
-<li>Every pick is posted on X <b>@PointsPerJoe</b> before puck drop. Posts are never deleted.</li>
+<li>Every pick is posted on X <b>@PointsPerJoe</b> before puck drop. Posts are never deleted. Tap "See the post" next to any pick to check it.</li>
 <li>Each leg is graded as a flat 1-unit single at the DraftKings price when posted.</li>
 <li>"Hit rate vs. the prices" compares how often legs hit with how often the prices said they would. Above 0 means the legs beat the book's odds.</li>
 <li>"Beat the closing line" is the share of legs whose DK price moved my way between posting and puck drop. It's the fastest sign a model is sharp, because it doesn't depend on luck.</li>
@@ -166,7 +167,7 @@ else nights.innerHTML=[...dates].reverse().map((d,i)=>{
 const ps=PICKS.filter(p=>p.d===d), w=ps.filter(p=>p.r==='W').length, l=ps.filter(p=>p.r==='L').length, pend=ps.filter(p=>!p.r).length;
 const u=ps.reduce((a,p)=>a+unit(p),0);
 const rows=ps.map(p=>{const r=p.r==='W'?'<span class="chip w">Hit</span>':p.r==='L'?'<span class="chip l">Miss</span>':p.r==='P'?'<span class="chip p">No action</span>':'<span class="chip p">Pending</span>';
-return '<tr><td data-l="Player"><b>'+esc(p.p)+'</b> <span class="mut">'+esc(p.t)+' vs '+esc(p.vs)+'</span>'+(p.why?'<div class="why">'+esc(p.why)+'</div>':'')+'</td><td data-l="Market">'+esc(p.m)+'</td><td class="n" data-l="DK">'+esc(fmtO(p.o))+'</td><td class="n" data-l="Close">'+(typeof p.c==='number'?esc(fmtO(p.c)):'–')+'</td><td class="n" data-l="Model">'+esc(p.my)+'%</td><td class="n" data-l="Market %">'+esc(p.mk)+'%</td><td data-l="Result">'+r+'</td><td class="n" data-l="Units">'+(p.r==='W'||p.r==='L'?esc(fmtU(unit(p))):'–')+'</td></tr>'}).join('');
+return '<tr><td data-l="Player"><b>'+esc(p.p)+'</b> <span class="mut">'+esc(p.t)+' vs '+esc(p.vs)+'</span>'+(p.why?'<div class="why">'+esc(p.why)+'</div>':'')+(p.u?(p.at?'<div class="why">Posted '+esc(p.at)+' CT, puck drop '+esc(p.pd)+'</div>':'')+'<div class="proof"><a href="'+esc(p.u)+'" target="_blank" rel="noopener">See the post</a></div>':'')+'</td><td data-l="Market">'+esc(p.m)+'</td><td class="n" data-l="DK">'+esc(fmtO(p.o))+'</td><td class="n" data-l="Close">'+(typeof p.c==='number'?esc(fmtO(p.c)):'–')+'</td><td class="n" data-l="Model">'+esc(p.my)+'%</td><td class="n" data-l="Market %">'+esc(p.mk)+'%</td><td data-l="Result">'+r+'</td><td class="n" data-l="Units">'+(p.r==='W'||p.r==='L'?esc(fmtU(unit(p))):'–')+'</td></tr>'}).join('');
 return '<details class="night"'+(i===0?' open':'')+'><summary><b>'+esc(dLabel(d))+'</b><span>'+w+'-'+l+(pend?' · '+pend+' pending':'')+'</span><span class="chip '+(u>0?'w':u<0?'l':'p')+'">'+esc(fmtU(u))+'</span></summary><div class="scroll"><table class="stack"><thead><tr><th>Player</th><th>Market</th><th class="n">DK</th><th class="n">Close</th><th class="n">Model</th><th class="n">Market</th><th>Result</th><th class="n">Units</th></tr></thead><tbody>'+rows+'</tbody></table></div></details>';
 }).join('');
 const s=$('svg'), fig=$('fig');
