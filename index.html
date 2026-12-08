@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Points Per Joe | NHL props scoreboard</title>
+<meta name="description" content="Every NHL point and assist prop from @PointsPerJoe, graded at the posted price. Wins and losses.">
+<meta property="og:title" content="Points Per Joe Scoreboard">
+<meta property="og:description" content="Every NHL point and assist prop, graded at the posted price. Wins and losses.">
+<meta property="og:url" content="https://pointsperjoe.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@1,800;1,900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#08142a);--ink:light-dark(#0b1b33,#f2f5fa);--mut:light-dark(#55627a,#9fb0c8);--rule:light-dark(#d9dfe8,#22355a);--panel:light-dark(#f3f6fa,#0e1d3a);--navy:#0b1b33;--red:#e22334;--ice:#96bee6;--win:light-dark(#0f7a3e,#3ccf7a);--loss:light-dark(#c2261b,#ff6b5e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,.big{font-family:Montserrat,"Arial Black",sans-serif;font-style:italic;font-weight:900;letter-spacing:-.02em}
+h2{font-size:clamp(22px,2.6vw,30px);line-height:1.1;margin:0 0 6px}
+.mut{color:var(--mut)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.hero{background:var(--navy);color:#fff}
+.hero .mut{color:var(--ice)}
+.top{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:flex-end;justify-content:space-between}
+.brand{display:flex;gap:16px;align-items:center}
+.logo{width:64px;height:64px;flex:none;border-radius:50%;background:#0b1b33;border:2px solid #1e3a66}
+h1{font-size:clamp(32px,4.6vw,52px);line-height:1.05;margin:0}
+.lede{margin:6px 0 0;max-width:62ch;color:var(--ice)}
+.asof{font-size:14px;color:var(--ice);white-space:nowrap}
+.board{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,11em),1fr));gap:2px;margin-top:24px;background:#1e3a66;border:2px solid #1e3a66;border-radius:12px;overflow:hidden}
+.cell{background:#0a1730;padding:16px 18px 14px}
+.cell .big{display:block;font-size:clamp(38px,4.4vw,56px);line-height:1;color:#fff;font-variant-numeric:tabular-nums;white-space:nowrap}
+.cell .big.red{color:#ff4b5a}
+.cell .lab{display:block;margin-top:8px;font-size:14px;color:var(--ice)}
+.cell .sub{display:block;font-size:13px;color:#7f95b8;margin-top:2px}
+.chartwrap{margin-top:18px;background:#0a1730;border:2px solid #1e3a66;border-radius:12px;padding:14px 14px 8px}
+.chartwrap h3{margin:0 0 2px;font-size:16px;font-weight:600;color:#fff}
+.fig{position:relative;height:clamp(220px,28vw,320px)}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.fig svg text{font:13px Inter,sans-serif;fill:#9fb0c8}
+.empty{position:absolute;inset:0;display:grid;place-items:center;text-align:center;color:var(--ice);padding:16px}
+.empty b{display:block;color:#fff;font-size:18px}
+</style>
+<header class="hero band"><div class="wrap">
+<div class="top">
+<div class="brand">
+<svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="23" fill="none" stroke="#1e3a66" stroke-width="2"/><text x="31" y="36" text-anchor="middle" font-family="Montserrat,Arial Black,sans-serif" font-style="italic" font-weight="900" font-size="22" fill="#fff">PPJ</text><path d="M15 42h26l2 3H13z" fill="#e22334"/><circle cx="46" cy="43.5" r="2.6" fill="#fff"/></svg>
+<div>
+<h1>Points Per Joe Scoreboard</h1>
+<p class="lede">Every NHL player point &amp; assist prop I post, graded at the price I posted it. Wins and losses, nothing deleted.</p>
+</div>
+</div>
+<div class="asof" id="asof"></div>
+</div>
+<div class="board" aria-label="Official record">
+<div class="cell"><span class="big" id="rec">0-0</span><span class="lab">Legs hit – missed</span><span class="sub" id="recSub">Official record starts Dec 7</span></div>
+<div class="cell"><span class="big" id="hit">–</span><span class="lab">Leg hit rate</span><span class="sub" id="hitSub">Graded picks only</span></div>
+<div class="cell"><span class="big" id="edge">–</span><span class="lab">Hit rate vs. the prices, in points</span><span class="sub" id="edgeSub">Actual minus DK implied</span></div>
+<div class="cell"><span class="big" id="units">0.0u</span><span class="lab">Profit, flat 1-unit singles</span><span class="sub" id="roiSub">ROI –</span></div>
+<div class="cell"><span class="big" id="clv">–</span><span class="lab">Beat the closing line</span><span class="sub" id="clvSub">Price moved my way by puck drop</span></div>
+</div>
+<div class="chartwrap">
+<h3 id="chartTitle">Running units, 1 unit on every leg at the posted DK price</h3>
+<div class="fig" id="fig"><svg id="svg" role="img" aria-label="Cumulative units by night"></svg><div class="empty" id="empty"><div><b>Day 1 is Monday, Dec 7</b>Picks go up on X before puck drop. This line starts at 0.</div></div></div>
+</div>
+</div></header>
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(20px,3vw,40px)}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+.nights{display:flex;flex-direction:column;gap:10px}
+.night{border:1px solid var(--rule);border-radius:10px;background:var(--panel);padding:10px 12px}
+.night summary{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline;cursor:pointer;list-style:none;min-height:32px}
+.night summary::-webkit-details-marker{display:none}
+.night summary b{font-size:16px}
+.chip{font-size:13px;font-weight:600;padding:2px 8px;border-radius:99px;white-space:nowrap}
+.chip.w{color:var(--win);background:color-mix(in srgb,var(--win) 14%,transparent)}
+.chip.l{color:var(--loss);background:color-mix(in srgb,var(--loss) 14%,transparent)}
+.chip.p{color:var(--mut);background:color-mix(in srgb,var(--mut) 14%,transparent)}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14px;margin-top:8px}
+th,td{padding:7px 8px;border-top:1px solid var(--rule);text-align:left}
+th{font-size:13px;color:var(--mut);font-weight:600}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+th.n{text-align:right}
+.why{color:var(--mut);font-size:13px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-top:1px solid var(--rule)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);color:var(--mut)}td.n{text-align:right}}
+.side{display:flex;flex-direction:column;gap:16px}
+.box{border:1px solid var(--rule);border-radius:10px;padding:14px 16px}
+.box h3{margin:0 0 6px;font-size:16px}
+.box p,.box li{margin:0;font-size:15px}
+.box ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px}
+.test{background:var(--panel)}
+.rg{font-size:14px;color:var(--mut);border-top:1px solid var(--rule);margin-top:28px;padding-top:16px}
+.nopicks{border:1px dashed var(--rule);border-radius:10px;padding:18px;color:var(--mut)}
+</style>
+<main class="band"><div class="wrap two">
+<section>
+<h2>Night by night</h2>
+<p class="mut" style="margin:0 0 12px">Newest first. Tap a night to see every leg, its price, my model's number and the market's.</p>
+<div class="nights" id="nights"></div>
+</section>
+<aside class="side">
+<div class="box">
+<h3>How it's graded</h3>
+<ul>
+<li>Every pick is posted on X <b>@PointsPerJoe</b> before puck drop. Posts are never deleted.</li>
+<li>Each leg is graded as a flat 1-unit single at the DraftKings price when posted.</li>
+<li>"Hit rate vs. the prices" compares how often legs hit with how often the prices said they would. Above 0 means the legs beat the book's odds.</li>
+<li>"Beat the closing line" is the share of legs whose DK price moved my way between posting and puck drop. It's the fastest sign a model is sharp, because it doesn't depend on luck.</li>
+<li>A scratched player or void bet counts as no action and leaves the record unchanged.</li>
+<li>Parlays aren't tracked. Combine the legs however you like.</li>
+<li>No pick is ever a lock.</li>
+</ul>
+</div>
+</aside>
+</div>
+<div class="wrap rg">21+, bet responsibly. Gambling problem? Call 1-800-GAMBLER. Picks are opinions from a personal model, not financial advice.</div>
+</main>
+<script src="picks.js"></script>
+<script>
+{
+const PICKS=window.PICKS||[];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const imp=o=>o<0?(-o)/((-o)+100):100/(o+100);
+const win=o=>o<0?100/(-o):o/100;
+const fmtO=o=>o>0?'+'+o:String(o);
+const fmtU=u=>(u>0?'+':u<0?'−':'')+Math.abs(u).toFixed(1)+'u';
+const pct=x=>(x*100).toFixed(0)+'%';
+const dLabel=d=>{const [y,m,dd]=d.split('-').map(Number);return new Date(y,m-1,dd).toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'})};
+const unit=p=>p.r==='W'?win(p.o):p.r==='L'?-1:0;
+const graded=PICKS.filter(p=>p.r==='W'||p.r==='L');
+const W=graded.filter(p=>p.r==='W').length, L=graded.length-W;
+const units=graded.reduce((a,p)=>a+unit(p),0);
+const $=id=>document.getElementById(id);
+$('rec').textContent=W+'-'+L;
+if(graded.length){
+const hr=W/graded.length, ip=graded.reduce((a,p)=>a+imp(p.o),0)/graded.length, ed=hr-ip;
+$('recSub').textContent=graded.length+' graded legs';
+$('hit').textContent=pct(hr);
+$('hitSub').textContent=W+' of '+graded.length;
+$('edge').textContent=(ed>=0?'+':'−')+Math.abs(ed*100).toFixed(1);
+$('edge').classList.toggle('red',ed<0);
+$('edgeSub').textContent='Hit '+pct(hr)+' vs. '+pct(ip)+' implied';
+$('units').textContent=fmtU(units);
+$('units').classList.toggle('red',units<0);
+$('roiSub').textContent='ROI '+(units/graded.length*100>=0?'+':'')+(units/graded.length*100).toFixed(1)+'% on '+graded.length+'u risked';
+}
+const withC=PICKS.filter(p=>typeof p.c==='number'&&p.r!=='P');
+if(withC.length){
+const beat=withC.filter(p=>imp(p.c)>imp(p.o)).length, avg=withC.reduce((a,p)=>a+(imp(p.c)-imp(p.o)),0)/withC.length;
+$('clv').textContent=pct(beat/withC.length);
+$('clvSub').textContent=beat+' of '+withC.length+' legs · avg '+(avg>=0?'+':'−')+Math.abs(avg*100).toFixed(1)+' pts';
+}
+const dates=[...new Set(PICKS.map(p=>p.d))].sort();
+const last=dates[dates.length-1];
+$('asof').textContent=last?'Updated through '+dLabel(last):'Record opens Mon, Dec 7';
+const nights=$('nights');
+if(!dates.length){nights.innerHTML='<div class="nopicks">No official picks yet. The first slate posts Monday, Dec 7 on X @PointsPerJoe, and every leg lands here the next morning.</div>';}
+else nights.innerHTML=[...dates].reverse().map((d,i)=>{
+const ps=PICKS.filter(p=>p.d===d), w=ps.filter(p=>p.r==='W').length, l=ps.filter(p=>p.r==='L').length, pend=ps.filter(p=>!p.r).length;
+const u=ps.reduce((a,p)=>a+unit(p),0);
+const rows=ps.map(p=>{const r=p.r==='W'?'<span class="chip w">Hit</span>':p.r==='L'?'<span class="chip l">Miss</span>':p.r==='P'?'<span class="chip p">No action</span>':'<span class="chip p">Pending</span>';
+return '<tr><td data-l="Player"><b>'+esc(p.p)+'</b> <span class="mut">'+esc(p.t)+' vs '+esc(p.vs)+'</span>'+(p.why?'<div class="why">'+esc(p.why)+'</div>':'')+'</td><td data-l="Market">'+esc(p.m)+'</td><td class="n" data-l="DK">'+esc(fmtO(p.o))+'</td><td class="n" data-l="Close">'+(typeof p.c==='number'?esc(fmtO(p.c)):'–')+'</td><td class="n" data-l="Model">'+esc(p.my)+'%</td><td class="n" data-l="Market %">'+esc(p.mk)+'%</td><td data-l="Result">'+r+'</td><td class="n" data-l="Units">'+(p.r==='W'||p.r==='L'?esc(fmtU(unit(p))):'–')+'</td></tr>'}).join('');
+return '<details class="night"'+(i===0?' open':'')+'><summary><b>'+esc(dLabel(d))+'</b><span>'+w+'-'+l+(pend?' · '+pend+' pending':'')+'</span><span class="chip '+(u>0?'w':u<0?'l':'p')+'">'+esc(fmtU(u))+'</span></summary><div class="scroll"><table class="stack"><thead><tr><th>Player</th><th>Market</th><th class="n">DK</th><th class="n">Close</th><th class="n">Model</th><th class="n">Market</th><th>Result</th><th class="n">Units</th></tr></thead><tbody>'+rows+'</tbody></table></div></details>';
+}).join('');
+const s=$('svg'), fig=$('fig');
+const series=[{d:'',u:0}];let run=0;
+dates.forEach(d=>{run+=PICKS.filter(p=>p.d===d).reduce((a,p)=>a+unit(p),0);series.push({d,u:run})});
+const gradedDates=dates.filter(d=>PICKS.some(p=>p.d===d&&(p.r==='W'||p.r==='L')));
+if(gradedDates.length){$('empty').style.display='none'}
+const draw=()=>{
+if(!gradedDates.length){s.innerHTML='';return}
+const Wd=s.clientWidth,H=s.clientHeight,m={l:46,r:16,t:16,b:26};
+const lo=Math.min(0,...series.map(x=>x.u)),hi=Math.max(1,...series.map(x=>x.u));
+const pad=(hi-lo)*.12||1,y0=lo-(lo<0?pad:0),y1=hi+pad;
+const X=i=>m.l+(Wd-m.l-m.r)*(series.length>1?i/(series.length-1):0);
+const Y=v=>m.t+(H-m.t-m.b)*(1-(v-y0)/(y1-y0));
+const step=Math.max(1,Math.ceil((y1-y0)/5));
+let g='';
+for(let v=Math.ceil(y0);v<=y1;v+=step){g+='<line x1="'+m.l+'" x2="'+(Wd-m.r)+'" y1="'+Y(v)+'" y2="'+Y(v)+'" stroke="'+(v===0?'#5a7099':'#1e3a66')+'" stroke-width="'+(v===0?1.5:1)+'"/><text x="'+(m.l-8)+'" y="'+(Y(v)+4)+'" text-anchor="end">'+(v>0?'+':'')+v+'u</text>'}
+let path='M'+X(0)+','+Y(0);
+series.forEach((p,i)=>{if(i){path+='H'+X(i)+'V'+Y(p.u)}});
+const area=path+'V'+Y(0)+'Z';
+g+='<path d="'+area+'" fill="#e22334" fill-opacity=".18"/><path d="'+path+'" fill="none" stroke="#ff4b5a" stroke-width="3" stroke-linejoin="round"/>';
+const every=Wd<520?Math.ceil(series.length/4):Math.ceil(series.length/8);
+series.forEach((p,i)=>{if(i&&((i-1)%every===0||i===series.length-1)){const lab=dLabel(p.d).replace(/^\w+, /,'');g+='<text x="'+X(i)+'" y="'+(H-6)+'" text-anchor="'+(i===series.length-1?'end':'middle')+'">'+esc(lab)+'</text>'}});
+const lp=series[series.length-1];
+g+='<circle cx="'+X(series.length-1)+'" cy="'+Y(lp.u)+'" r="5" fill="#fff"/>';
+s.innerHTML=g;
+};
+const ro=new ResizeObserver(draw);ro.observe(fig);
+}
+</script>
+</body>
+</html>
