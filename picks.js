@@ -10,4 +10,8 @@ window.PICKS = [
 {d:"2026-12-08",p:"Matvei Michkov",t:"PHI",vs:"WPG",m:"1+ point",o:-120,my:67,mk:50,r:"W",why:"Point in 8 of his last 10, top power play",u:"https://x.com/PointsPerJoe/status/2130443040468636159",at:"5:22 PM",pd:"6:00 PM"},
 {d:"2026-12-08",p:"Taylor Hall",t:"CAR",vs:"NYR",m:"1+ point",o:-105,my:63,mk:50,r:"L",why:"Plays with Blake, point in 7 of his last 10",u:"https://x.com/PointsPerJoe/status/2130443040468636159",at:"5:22 PM",pd:"6:00 PM"},
 {d:"2026-12-08",p:"Mitch Marner",t:"VGK",vs:"MTL",m:"1+ assist",o:-150,my:70,mk:55,r:"W",why:"Assist in five straight, top power play",u:"https://x.com/PointsPerJoe/status/2130443040468636159",at:"5:22 PM",pd:"6:00 PM"},
+{d:"2026-12-09",p:"Connor Brown",t:"NJ",vs:"DET",m:"1+ point",o:-140,c:-135,my:71,mk:56,r:"W",why:"Point in all of his last five, top line and power play with Jack Hughes",u:"https://x.com/PointsPerJoe/status/2130784969127559299",at:"4:01 PM",pd:"6:00 PM"},
+{d:"2026-12-09",p:"Nico Hischier",t:"NJ",vs:"DET",m:"1+ point",o:-180,c:-180,my:75,mk:62,r:"W",why:"Centers line two and plays PP1 vs Detroit",u:"https://x.com/PointsPerJoe/status/2130807754340331901",at:"5:32 PM",pd:"6:00 PM"},
+{d:"2026-12-09",p:"Wyatt Johnston",t:"DAL",vs:"TOR",m:"1+ point",o:-205,c:-205,my:75,mk:64,r:"W",why:"Centers Rantanen and runs PP1 vs a struggling Bobrovsky",u:"https://x.com/PointsPerJoe/status/2130807754340331901",at:"5:32 PM",pd:"6:30 PM"},
+{d:"2026-12-09",p:"Ivar Stenberg",t:"SJ",vs:"LA",m:"1+ point",o:-120,c:-125,my:66,mk:50,r:"W",why:"Celebrini's line and the top power play",u:"https://x.com/PointsPerJoe/status/2130807754340331901",at:"5:32 PM",pd:"8:30 PM"},
 ];
