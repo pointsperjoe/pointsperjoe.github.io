@@ -14,4 +14,9 @@ window.PICKS = [
 {d:"2026-12-09",p:"Nico Hischier",t:"NJ",vs:"DET",m:"1+ point",o:-180,c:-180,my:75,mk:62,r:"W",why:"Centers line two and plays PP1 vs Detroit",u:"https://x.com/PointsPerJoe/status/2130807754340331901",at:"5:32 PM",pd:"6:00 PM"},
 {d:"2026-12-09",p:"Wyatt Johnston",t:"DAL",vs:"TOR",m:"1+ point",o:-205,c:-205,my:75,mk:64,r:"W",why:"Centers Rantanen and runs PP1 vs a struggling Bobrovsky",u:"https://x.com/PointsPerJoe/status/2130807754340331901",at:"5:32 PM",pd:"6:30 PM"},
 {d:"2026-12-09",p:"Ivar Stenberg",t:"SJ",vs:"LA",m:"1+ point",o:-120,c:-125,my:66,mk:50,r:"W",why:"Celebrini's line and the top power play",u:"https://x.com/PointsPerJoe/status/2130807754340331901",at:"5:32 PM",pd:"8:30 PM"},
+{d:"2026-12-10",p:"Evan Bouchard",t:"EDM",vs:"BUF",m:"1+ assist",o:-155,c:-155,my:73,mk:58,r:"W",why:"Quarterbacks the McDavid-Draisaitl power play",u:"https://x.com/PointsPerJoe/status/2131167832423407849",at:"5:23 PM",pd:"6:00 PM"},
+{d:"2026-12-10",p:"Quinn Hughes",t:"MIN",vs:"CBJ",m:"1+ assist",o:-155,c:-175,my:77,mk:59,r:"L",why:"Assist in 9 of his last 10, almost 28 minutes a night against a leaky Columbus team",u:"https://x.com/PointsPerJoe/status/2131152389013160283",at:"4:21 PM",pd:"6:00 PM"},
+{d:"2026-12-10",p:"Seth Jones",t:"FLA",vs:"PIT",m:"1+ point",o:-155,c:-155,my:68,mk:56,r:"W",why:"Florida's top power play vs Pittsburgh's backup",u:"https://x.com/PointsPerJoe/status/2131167832423407849",at:"5:23 PM",pd:"6:00 PM"},
+{d:"2026-12-10",p:"Ryan Leonard",t:"WSH",vs:"SEA",m:"1+ point",o:-150,c:-150,my:75,mk:57,r:"W",why:"Point in 9 of his last 10, top power play",u:"https://x.com/PointsPerJoe/status/2131167832423407849",at:"5:23 PM",pd:"8:30 PM"},
+{d:"2026-12-10",p:"Steven Stamkos",t:"NSH",vs:"VAN",m:"1+ point",o:-245,my:83,mk:67,r:"W",why:"Five straight with a point, facing a weak goalie",u:"https://x.com/PointsPerJoe/status/2131167832423407849",at:"5:23 PM",pd:"8:00 PM"},
 ];
