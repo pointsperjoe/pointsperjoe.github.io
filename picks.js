@@ -19,4 +19,8 @@ window.PICKS = [
 {d:"2026-12-10",p:"Seth Jones",t:"FLA",vs:"PIT",m:"1+ point",o:-155,c:-155,my:68,mk:56,r:"W",why:"Florida's top power play vs Pittsburgh's backup",u:"https://x.com/PointsPerJoe/status/2131167832423407849",at:"5:23 PM",pd:"6:00 PM"},
 {d:"2026-12-10",p:"Ryan Leonard",t:"WSH",vs:"SEA",m:"1+ point",o:-150,c:-150,my:75,mk:57,r:"W",why:"Point in 9 of his last 10, top power play",u:"https://x.com/PointsPerJoe/status/2131167832423407849",at:"5:23 PM",pd:"8:30 PM"},
 {d:"2026-12-10",p:"Steven Stamkos",t:"NSH",vs:"VAN",m:"1+ point",o:-245,my:83,mk:67,r:"W",why:"Five straight with a point, facing a weak goalie",u:"https://x.com/PointsPerJoe/status/2131167832423407849",at:"5:23 PM",pd:"8:00 PM"},
+{d:"2026-12-11",p:"Jackson Blake",t:"CAR",vs:"NYI",m:"1+ point",o:-195,c:-210,my:83,mk:63,r:"W",why:"Point in 9 of his last 10, top power play, and the Islanders are on a back-to-back",u:"https://x.com/PointsPerJoe/status/2131503058198909025",at:"3:35 PM",pd:"6:00 PM"},
+{d:"2026-12-11",p:"Joel Farabee",t:"CGY",vs:"PHI",m:"1+ point",o:-115,c:-115,my:61,mk:51,r:"L",why:"Top line and power play vs a shaky Woll",u:"https://x.com/PointsPerJoe/status/2131529877623079278",at:"5:21 PM",pd:"6:00 PM"},
+{d:"2026-12-11",p:"Matvei Michkov",t:"PHI",vs:"CGY",m:"1+ point",o:-180,c:-180,my:72,mk:59,r:"L",why:"Top line and power play vs a tired Calgary team",u:"https://x.com/PointsPerJoe/status/2131529877623079278",at:"5:21 PM",pd:"6:00 PM"},
+{d:"2026-12-11",p:"Ivar Stenberg",t:"SJ",vs:"LA",m:"1+ point",o:-125,c:-120,my:72,mk:54,r:"W",why:"Celebrini's line and the top power play",u:"https://x.com/PointsPerJoe/status/2131529877623079278",at:"5:21 PM",pd:"9:00 PM"},
 ];
