@@ -23,4 +23,9 @@ window.PICKS = [
 {d:"2026-12-11",p:"Joel Farabee",t:"CGY",vs:"PHI",m:"1+ point",o:-115,c:-115,my:61,mk:51,r:"L",why:"Top line and power play vs a shaky Woll",u:"https://x.com/PointsPerJoe/status/2131529877623079278",at:"5:21 PM",pd:"6:00 PM"},
 {d:"2026-12-11",p:"Matvei Michkov",t:"PHI",vs:"CGY",m:"1+ point",o:-180,c:-180,my:72,mk:59,r:"L",why:"Top line and power play vs a tired Calgary team",u:"https://x.com/PointsPerJoe/status/2131529877623079278",at:"5:21 PM",pd:"6:00 PM"},
 {d:"2026-12-11",p:"Ivar Stenberg",t:"SJ",vs:"LA",m:"1+ point",o:-125,c:-120,my:72,mk:54,r:"W",why:"Celebrini's line and the top power play",u:"https://x.com/PointsPerJoe/status/2131529877623079278",at:"5:21 PM",pd:"9:00 PM"},
+{d:"2026-12-12",p:"Quinn Hughes",t:"MIN",vs:"WPG",m:"1+ assist",o:-185,c:-195,my:73,mk:62,r:"W",why:"Runs top power play, assist in 82% of games",u:"https://x.com/PointsPerJoe/status/2131812389783834673",at:"12:04 PM",pd:"2:30 PM"},
+{d:"2026-12-12",p:"Zach Benson",t:"BUF",vs:"ANA",m:"1+ point",o:-185,c:-185,my:75,mk:63,r:"W",why:"Top line and PP1 vs a backup goalie",u:"https://x.com/PointsPerJoe/status/2131894038189986017",at:"5:28 PM",pd:"6:00 PM"},
+{d:"2026-12-12",p:"Evan Bouchard",t:"EDM",vs:"OTT",m:"1+ assist",o:-125,c:-125,my:71,mk:52,r:"W",why:"Assists in 9 of last 10 on McDavid's PP1",u:"https://x.com/PointsPerJoe/status/2131894038189986017",at:"5:28 PM",pd:"6:00 PM"},
+{d:"2026-12-12",p:"Seth Jones",t:"FLA",vs:"DET",m:"1+ point",o:-140,c:-140,my:70,mk:54,r:"W",why:"Points in 5 straight; Detroit on a back-to-back",u:"https://x.com/PointsPerJoe/status/2131894038189986017",at:"5:28 PM",pd:"6:00 PM"},
+{d:"2026-12-12",p:"Ryan Leonard",t:"WSH",vs:"COL",m:"1+ point",o:-120,c:-120,my:69,mk:50,r:"L",why:"Points in 9 of 10, PP1 vs a backup",u:"https://x.com/PointsPerJoe/status/2131894038189986017",at:"5:28 PM",pd:"8:00 PM"},
 ];
