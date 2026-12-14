@@ -28,4 +28,11 @@ window.PICKS = [
 {d:"2026-12-12",p:"Evan Bouchard",t:"EDM",vs:"OTT",m:"1+ assist",o:-125,c:-125,my:71,mk:52,r:"W",why:"Assists in 9 of last 10 on McDavid's PP1",u:"https://x.com/PointsPerJoe/status/2131894038189986017",at:"5:28 PM",pd:"6:00 PM"},
 {d:"2026-12-12",p:"Seth Jones",t:"FLA",vs:"DET",m:"1+ point",o:-140,c:-140,my:70,mk:54,r:"W",why:"Points in 5 straight; Detroit on a back-to-back",u:"https://x.com/PointsPerJoe/status/2131894038189986017",at:"5:28 PM",pd:"6:00 PM"},
 {d:"2026-12-12",p:"Ryan Leonard",t:"WSH",vs:"COL",m:"1+ point",o:-120,c:-120,my:69,mk:50,r:"L",why:"Points in 9 of 10, PP1 vs a backup",u:"https://x.com/PointsPerJoe/status/2131894038189986017",at:"5:28 PM",pd:"8:00 PM"},
+{d:"2026-12-12",p:"Connor Brown",t:"NJ",vs:"BOS",m:"1+ point",o:-125,my:73,mk:54,r:"L",why:"Top line and power play, Pastrnak out for Boston",u:"https://x.com/PointsPerJoe/status/2131812389783834673",at:"12:04 PM",pd:"12:08 PM"},
+{d:"2026-12-12",p:"Nico Hischier",t:"NJ",vs:"BOS",m:"1+ point",o:-180,my:77,mk:61,r:"W",why:"Top-line center, Boston without Pastrnak",u:"https://x.com/PointsPerJoe/status/2131812389783834673",at:"12:04 PM",pd:"12:08 PM"},
+{d:"2026-12-13",p:"Jackson Blake",t:"CAR",vs:"BOS",m:"1+ point",o:-220,my:85,mk:64,r:"W",why:"Point in 9 of last 10 on PP1, Boston on a back-to-back",u:"https://x.com/pointsperjoe/status/2132163193204068673",at:"11:18 AM",pd:"12:00 PM"},
+{d:"2026-12-13",p:"Shayne Gostisbehere",t:"CAR",vs:"BOS",m:"1+ assist",o:-110,my:63,mk:48,r:"L",why:"PP1 quarterback, assist in 4 of his last 5",u:"https://x.com/pointsperjoe/status/2132163193204068673",at:"11:18 AM",pd:"12:00 PM"},
+{d:"2026-12-13",p:"Cutter Gauthier",t:"ANA",vs:"TOR",m:"1+ point",o:-215,c:-215,my:72,mk:65,r:"W",why:"Top line and PP1 in the slate's highest-total game",u:"https://x.com/pointsperjoe/status/2132253109699137640",at:"5:15 PM",pd:"6:00 PM"},
+{d:"2026-12-13",p:"Jackson LaCombe",t:"ANA",vs:"TOR",m:"1+ assist",o:-125,c:-125,my:55,mk:49,r:"W",why:"Anaheim's PP1 defenseman vs a struggling Bobrovsky",u:"https://x.com/pointsperjoe/status/2132253109699137640",at:"5:15 PM",pd:"6:00 PM"},
+{d:"2026-12-13",p:"Pavel Buchnevich",t:"STL",vs:"TB",m:"1+ point",o:-110,c:105,my:62,mk:48,r:"L",why:"Point in 9 of his last 10, top power play",u:"https://x.com/pointsperjoe/status/2132253109699137640",at:"5:15 PM",pd:"7:00 PM"},
 ];
