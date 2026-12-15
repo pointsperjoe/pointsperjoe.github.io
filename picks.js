@@ -42,4 +42,10 @@ window.PICKS = [
 {d:"2026-12-14",p:"Ivar Stenberg",t:"SJ",vs:"VAN",m:"1+ point",o:-205,my:79,mk:62,r:"W",why:"Top line and PP1 with Celebrini, points in 9 of 10",u:"https://x.com/pointsperjoe/status/2132617955578114077",at:"5:25 PM",pd:"9:00 PM"},
 {d:"2026-12-15",p:"Jackson Blake",t:"CAR",vs:"CBJ",m:"1+ point",o:-175,my:82,mk:60,why:"Points in 10 straight on PP1, Carolina has the top team total",u:"https://x.com/pointsperjoe/status/2132943539109802007",at:"2:59 PM",pd:"6:00 PM"},
 {d:"2026-12-15",p:"Artemi Panarin",t:"LA",vs:"DET",m:"1+ point",o:-210,my:82,mk:64,why:"Points in 10 straight, Detroit starts third-stringer Postava",u:"https://x.com/pointsperjoe/status/2132943539109802007",at:"2:59 PM",pd:"6:30 PM"},
+{d:"2026-12-15",p:"Zach Benson",t:"BUF",vs:"CGY",m:"1+ point",o:-170,my:75,mk:60,why:"9 of 10 on Buffalo's top line, PP1",u:"https://x.com/pointsperjoe/status/2132968480223776825",at:"4:38 PM",pd:"6:00 PM"},
+{d:"2026-12-15",p:"Nico Hischier",t:"NJ",vs:"NYR",m:"1+ point",o:-205,my:79,mk:63,why:"9 of 10 on PP1 vs backup Korpisalo",u:"https://x.com/pointsperjoe/status/2132968480223776825",at:"4:38 PM",pd:"6:00 PM"},
+{d:"2026-12-15",p:"Wyatt Johnston",t:"DAL",vs:"WSH",m:"1+ point",o:-180,my:80,mk:63,why:"9 of 10 centering Dallas's top line, PP1",u:"https://x.com/pointsperjoe/status/2132968480223776825",at:"4:38 PM",pd:"8:30 PM"},
+{d:"2026-12-15",p:"Seth Jones",t:"FLA",vs:"BOS",m:"1+ point",o:-125,my:70,mk:52,why:"Points in 5 straight running Florida's PP1",u:"https://x.com/pointsperjoe/status/2132968480223776825",at:"4:38 PM",pd:"6:00 PM"},
+{d:"2026-12-15",p:"Adrian Kempe",t:"LA",vs:"DET",m:"1+ point",o:-160,my:73,mk:58,why:"5 straight with Panarin vs a third-stringer",u:"https://x.com/pointsperjoe/status/2132968480223776825",at:"4:38 PM",pd:"6:30 PM"},
+{d:"2026-12-15",p:"Timo Meier",t:"NJ",vs:"NYR",m:"1+ point",o:-155,my:73,mk:59,why:"5 straight with Jack Hughes, vs a backup",u:"https://x.com/pointsperjoe/status/2132968480223776825",at:"4:38 PM",pd:"6:00 PM"},
 ];
