@@ -291,7 +291,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:10px 20px;flex-wrap:
     <li>Every pick is posted on X <b>@PointsPerJoe</b> before puck drop. Posts are never deleted. Tap "See the post" on any pick to check it.</li>
     <li>Each pick is graded as a 1-unit single at the DraftKings price when I posted it.</li>
     <li>"Me" is my model's chance the pick hits. "Market" is the chance DK's price implies.</li>
-    <li id="clvRule" hidden>"Beat the closing line" is the share of picks whose DK price moved my way between posting and puck drop.</li>
+    <li id="clvRule" hidden>"Closing line" compares my posted DK price with the DK price at puck drop. Beat means the price moved my way after I posted, same means it didn't move, worse means it moved against me.</li>
     <li>A scratched player or void bet counts as no action and leaves the record unchanged.</li>
     <li>Parlays aren't tracked. Combine the picks however you like.</li>
     <li>No pick is ever a lock.</li>
@@ -343,7 +343,7 @@ if(S.g.length){
  $('hitSub').textContent='DK prices needed '+pct(S.ip)+' to break even';
  const hb=$('hitbar');hb.hidden=false;hb.querySelector('i').style.width=(S.hr*100)+'%';hb.querySelector('u').style.left=(S.ip*100)+'%';
  const wc=PICKS.filter(p=>typeof p.c==='number'&&p.r!=='P');
- if(wc.length>=10){const beat=wc.filter(p=>imp(p.c)>imp(p.o)).length;$('tile4').textContent=pct(beat/wc.length);$('tile4l').textContent='Beat the closing line';$('tile4s').textContent=beat+' of '+wc.length+' picks';$('clvRule').hidden=false;}
+ if(wc.length>=10){const beat=wc.filter(p=>imp(p.c)>imp(p.o)).length;const same=wc.filter(p=>p.c===p.o).length,worse=wc.length-beat-same;$('tile4').textContent=beat+'-'+same+'-'+worse;$('tile4l').textContent='Vs. the closing line';$('tile4s').textContent='beat · same · worse, '+wc.length+' picks';$('clvRule').hidden=false;}
  else{$('tile4').textContent=pct(S.my);$('tile4s').textContent='average model chance on graded picks';}
 }
 const last=dates[dates.length-1];
