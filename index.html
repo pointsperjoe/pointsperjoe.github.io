@@ -87,6 +87,9 @@ h1 span{color:var(--ice)}
 .join{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:99px;background:var(--red);color:#fff;font-weight:700;font-size:14px;text-decoration:none}
 .join:hover{filter:brightness(1.1)}
 .navr{display:flex;gap:8px;align-items:center}
+.bsky{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;background:#1185fe;color:#fff;flex:none}
+.bsky svg{width:20px;height:20px}
+.bsky:hover{filter:brightness(1.1)}
 main.wrap{padding-top:34px}
 .band{background:var(--card);border-bottom:1px solid var(--rule)}
 .sign{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:24px;align-items:center;padding:24px max(4vw,16px)}
@@ -183,6 +186,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:10px 20px;flex-wrap:
  .follow{min-height:36px;padding:0 13px;font-size:13px}
  .follow .full{display:none}
  .join{min-height:36px;padding:0 12px;font-size:13px}
+ .bsky{width:36px;height:36px}
+ .bsky svg{width:18px;height:18px}
+ .navr{gap:6px}
  .brand b{display:none}
  .brand b{font-size:17px}
 }
@@ -198,7 +204,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:10px 20px;flex-wrap:
    <svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#0b1b33" stroke="#1e3a66" stroke-width="2"/><text x="31" y="36" text-anchor="middle" font-family="Montserrat,Arial Black,sans-serif" font-style="italic" font-weight="900" font-size="22" fill="#fff">PPJ</text><path d="M15 42h26l2 3H13z" fill="#e22334"/><circle cx="46" cy="43.5" r="2.6" fill="#fff"/></svg>
    <b class="disp">Points Per Joe</b>
   </a>
-  <div class="navr"><a class="join" href="#signup">Get picks free</a><a class="follow" href="https://x.com/PointsPerJoe" target="_blank" rel="noopener">Follow<span class="full"> @PointsPerJoe</span></a></div>
+  <div class="navr"><a class="join" href="#signup">Get picks free</a><a class="follow" href="https://x.com/PointsPerJoe" target="_blank" rel="noopener">Follow<span class="full"> @PointsPerJoe</span></a><a class="bsky" href="https://bsky.app/profile/pointsperjoe.bsky.social" target="_blank" rel="noopener" aria-label="Points Per Joe on Bluesky" title="Bluesky"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.3 3.8C8.6 5.5 11.1 9 12 10.9c.9-1.9 3.4-5.4 5.7-7.1 1.7-1.2 4.4-2.2 4.4.9 0 .6-.4 5.2-.6 5.9-.7 2.6-3.3 3.2-5.6 2.8 4 .7 5.1 3 2.9 5.2-4.2 4.3-6-1.1-6.5-2.5l-.3-.8-.3.8c-.5 1.4-2.3 6.8-6.5 2.5-2.2-2.2-1.1-4.5 2.9-5.2-2.3.4-4.9-.2-5.6-2.8C2.3 9.9 1.9 5.3 1.9 4.7c0-3.1 2.7-2.1 4.4-.9z"/></svg></a></div>
  </div>
 
  <div class="intro">
@@ -294,7 +300,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:10px 20px;flex-wrap:
 <footer>
  <div class="wrap">
   <span>21+. Gambling problem? Call 1-800-GAMBLER. Picks are opinions from a personal model, not financial advice.</span>
-  <span><a href="privacy.html">Privacy policy</a> · <a href="https://x.com/PointsPerJoe" target="_blank" rel="noopener">X</a></span>
+  <span><a href="privacy.html">Privacy policy</a> · <a href="https://x.com/PointsPerJoe" target="_blank" rel="noopener">X</a> · <a href="https://bsky.app/profile/pointsperjoe.bsky.social" target="_blank" rel="noopener">Bluesky</a></span>
  </div>
 </footer>
 
@@ -339,7 +345,8 @@ if(S.g.length){
 }
 const last=dates[dates.length-1];
 if(S.g.length)$('proof').innerHTML='Record so far: <b>'+S.w+'-'+S.l+', '+esc(fmtU(S.u))+'</b> at posted prices. Every pick public.';
-$('asof').textContent=last?'Updated through '+dLong(last):'Record opens Mon, Dec 7';
+const lastG=[...dates].reverse().find(d=>byDate(d).some(isG));
+$('asof').textContent=lastG?'Record updated through '+dLong(lastG):'Record opens Mon, Dec 7';
 
 /* calendar */
 if(dates.length){
@@ -371,9 +378,9 @@ const pickHTML=p=>{
 /* latest night */
 if(last){
  const ps=byDate(last),s=stats(ps),live=s.pend>0;
- $('latestTitle').textContent=live?'Tonight\'s picks':'Latest night';
+ $('latestTitle').textContent=live?'Today\'s picks':'Latest night';
  $('latestSub').textContent=live?'Posted before puck drop. Graded the next morning.':dLong(last)+'. Every pick, graded.';
- $('latestCard').innerHTML='<div class="night-h"><b>'+esc(dLong(last))+'</b>'+(live?'<span class="tag live">Live</span>':'')+'<span class="num">'+s.w+'-'+s.l+(s.pend?' · '+s.pend+' pending':'')+'</span>'+(s.g.length?'<span class="chip '+(s.u>=0?'w':'l')+'">'+esc(fmtU(s.u))+'</span>':'')+'</div><div class="picks">'+ps.map(pickHTML).join('')+'</div>';
+ $('latestCard').innerHTML='<div class="night-h"><b>'+esc(dLong(last))+'</b>'+(live?'<span class="tag live">Live</span>':'')+'<span class="num">'+(s.g.length?s.w+'-'+s.l+(s.pend?' · '+s.pend+' pending':''):s.pend+' pick'+(s.pend>1?'s':'')+' · results in the morning')+'</span>'+(s.g.length?'<span class="chip '+(s.u>=0?'w':'l')+'">'+esc(fmtU(s.u))+'</span>':'')+'</div><div class="picks">'+ps.map(pickHTML).join('')+'</div>';
 }else{$('latestCard').innerHTML='<div class="empty">No official picks yet.</div>'}
 
 /* weeks (Mon–Sun, Week 1 = first pick's week) */

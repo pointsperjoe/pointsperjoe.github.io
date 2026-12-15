@@ -35,4 +35,9 @@ window.PICKS = [
 {d:"2026-12-13",p:"Cutter Gauthier",t:"ANA",vs:"TOR",m:"1+ point",o:-215,c:-215,my:72,mk:65,r:"W",why:"Top line and PP1 in the slate's highest-total game",u:"https://x.com/pointsperjoe/status/2132253109699137640",at:"5:15 PM",pd:"6:00 PM"},
 {d:"2026-12-13",p:"Jackson LaCombe",t:"ANA",vs:"TOR",m:"1+ assist",o:-125,c:-125,my:55,mk:49,r:"W",why:"Anaheim's PP1 defenseman vs a struggling Bobrovsky",u:"https://x.com/pointsperjoe/status/2132253109699137640",at:"5:15 PM",pd:"6:00 PM"},
 {d:"2026-12-13",p:"Pavel Buchnevich",t:"STL",vs:"TB",m:"1+ point",o:-110,c:105,my:62,mk:48,r:"L",why:"Point in 9 of his last 10, top power play",u:"https://x.com/pointsperjoe/status/2132253109699137640",at:"5:15 PM",pd:"7:00 PM"},
+{d:"2026-12-14",p:"Zach Benson",t:"BUF",vs:"OTT",m:"1+ point",o:-140,my:68,mk:58,why:"Point in 9 of last 10 on the top line and PP1; Ottawa starts backup Ersson",u:"https://x.com/pointsperjoe/status/2132538733257707766",at:"12:10 PM",pd:"1:00 PM"},
+{d:"2026-12-14",p:"Seth Jones",t:"FLA",vs:"PHI",m:"1+ point",o:-130,my:70,mk:52,why:"Runs Florida's PP1 with Tkachuk out, points in 4 of 5",u:"https://x.com/pointsperjoe/status/2132617955578114077",at:"5:25 PM",pd:"6:00 PM"},
+{d:"2026-12-14",p:"Evan Bouchard",t:"EDM",vs:"MTL",m:"1+ assist",o:-155,my:76,mk:56,why:"PP1 quarterback vs backup Dobes, assists in 9 of 10",u:"https://x.com/pointsperjoe/status/2132617955578114077",at:"5:25 PM",pd:"6:30 PM"},
+{d:"2026-12-14",p:"Nazem Kadri",t:"COL",vs:"UTA",m:"1+ point",o:-155,my:68,mk:56,why:"Centers Colorado's PP1 with MacKinnon out",u:"https://x.com/pointsperjoe/status/2132617955578114077",at:"5:25 PM",pd:"8:00 PM"},
+{d:"2026-12-14",p:"Ivar Stenberg",t:"SJ",vs:"VAN",m:"1+ point",o:-205,my:79,mk:62,why:"Top line and PP1 with Celebrini, points in 9 of 10",u:"https://x.com/pointsperjoe/status/2132617955578114077",at:"5:25 PM",pd:"9:00 PM"},
 ];
