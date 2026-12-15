@@ -40,4 +40,6 @@ window.PICKS = [
 {d:"2026-12-14",p:"Evan Bouchard",t:"EDM",vs:"MTL",m:"1+ assist",o:-155,c:-135,my:76,mk:56,r:"W",why:"PP1 quarterback vs backup Dobes, assists in 9 of 10",u:"https://x.com/pointsperjoe/status/2132617955578114077",at:"5:25 PM",pd:"6:30 PM"},
 {d:"2026-12-14",p:"Nazem Kadri",t:"COL",vs:"UTA",m:"1+ point",o:-155,my:68,mk:56,r:"W",why:"Centers Colorado's PP1 with MacKinnon out",u:"https://x.com/pointsperjoe/status/2132617955578114077",at:"5:25 PM",pd:"8:00 PM"},
 {d:"2026-12-14",p:"Ivar Stenberg",t:"SJ",vs:"VAN",m:"1+ point",o:-205,my:79,mk:62,r:"W",why:"Top line and PP1 with Celebrini, points in 9 of 10",u:"https://x.com/pointsperjoe/status/2132617955578114077",at:"5:25 PM",pd:"9:00 PM"},
+{d:"2026-12-15",p:"Jackson Blake",t:"CAR",vs:"CBJ",m:"1+ point",o:-175,my:82,mk:60,why:"Points in 10 straight on PP1, Carolina has the top team total",u:"https://x.com/pointsperjoe/status/2132943539109802007",at:"2:59 PM",pd:"6:00 PM"},
+{d:"2026-12-15",p:"Artemi Panarin",t:"LA",vs:"DET",m:"1+ point",o:-210,my:82,mk:64,why:"Points in 10 straight, Detroit starts third-stringer Postava",u:"https://x.com/pointsperjoe/status/2132943539109802007",at:"2:59 PM",pd:"6:30 PM"},
 ];
