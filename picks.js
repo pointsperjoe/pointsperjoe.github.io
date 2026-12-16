@@ -48,4 +48,5 @@ window.PICKS = [
 {d:"2026-12-15",p:"Seth Jones",t:"FLA",vs:"BOS",m:"1+ point",o:-125,c:-130,my:70,mk:52,r:"L",why:"Points in 5 straight running Florida's PP1",u:"https://x.com/pointsperjoe/status/2132968480223776825",at:"4:38 PM",pd:"6:00 PM"},
 {d:"2026-12-15",p:"Adrian Kempe",t:"LA",vs:"DET",m:"1+ point",o:-160,c:-150,my:73,mk:58,r:"L",why:"5 straight with Panarin vs a third-stringer",u:"https://x.com/pointsperjoe/status/2132968480223776825",at:"4:38 PM",pd:"6:30 PM"},
 {d:"2026-12-15",p:"Timo Meier",t:"NJ",vs:"NYR",m:"1+ point",o:-155,c:-155,my:73,mk:59,r:"L",why:"5 straight with Jack Hughes, vs a backup",u:"https://x.com/pointsperjoe/status/2132968480223776825",at:"4:38 PM",pd:"6:00 PM"},
+{d:"2026-12-16",p:"Mika Zibanejad",t:"NYR",vs:"PHI",m:"1+ point",o:-165,my:70,mk:58,why:"Points in 5 straight on the Rangers' top line and PP1",u:"https://x.com/pointsperjoe/status/2133324949070733424",at:"4:14 PM",pd:"6:30 PM"},
 ];
