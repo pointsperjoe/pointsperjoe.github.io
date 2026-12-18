@@ -55,4 +55,6 @@ window.PICKS = [
 {d:"2026-12-17",p:"Erik Karlsson",t:"PIT",vs:"LA",m:"1+ assist",o:-105,c:-105,my:62,mk:50,r:"L",why:"Pass-first D on Pittsburgh's PP1 at near even money",u:"https://x.com/pointsperjoe/status/2133692578981630406",at:"4:35 PM",pd:"6:00 PM"},
 {d:"2026-12-17",p:"Evan Bouchard",t:"EDM",vs:"DAL",m:"1+ assist",o:-145,c:-150,my:76,mk:55,r:"W",why:"Assist in 9 of 10, Dallas starts backup DeSmith",u:"https://x.com/pointsperjoe/status/2133692578981630406",at:"4:35 PM",pd:"7:00 PM"},
 {d:"2026-12-17",p:"Jackson Blake",t:"CAR",vs:"UTA",m:"1+ point",o:-180,c:-180,my:86,mk:61,r:"L",why:"Points in 10 straight on Carolina's PP1",u:"https://x.com/pointsperjoe/status/2133692578981630406",at:"4:35 PM",pd:"8:00 PM"},
+{d:"2026-12-18",p:"Zach Benson",t:"BUF",vs:"MTL",m:"1+ point",o:-140,my:68,mk:57,why:"Top line and PP1 vs. Dobes, one of the slate's weaker goalies",u:"https://x.com/PointsPerJoe/status/2134052808148361349",at:"4:26 PM",pd:"6:30 PM"},
+{d:"2026-12-18",p:"Jackson Blake",t:"CAR",vs:"COL",m:"1+ point",o:-140,my:75,mk:56,why:"Point in 9 of 10 on PP1 vs. Colorado backup Wedgewood",u:"https://x.com/PointsPerJoe/status/2134052808148361349",at:"4:26 PM",pd:"8:00 PM"},
 ];
