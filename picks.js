@@ -59,4 +59,5 @@ window.PICKS = [
 {d:"2026-12-18",p:"Jackson Blake",t:"CAR",vs:"COL",m:"1+ point",o:-140,c:-150,my:75,mk:56,r:"L",why:"Point in 9 of 10 on PP1 vs. Colorado backup Wedgewood",u:"https://x.com/PointsPerJoe/status/2134052808148361349",at:"4:26 PM",pd:"8:00 PM"},
 {d:"2026-12-18",p:"Matvei Michkov",t:"PHI",vs:"DET",m:"1+ point",o:-160,c:-160,my:70,mk:58,r:"L",why:"Top line and PP1 vs. Gibson, Detroit on a back-to-back",u:"https://x.com/PointsPerJoe/status/2134067941763149849",at:"5:27 PM",pd:"6:00 PM"},
 {d:"2026-12-18",p:"Mitch Marner",t:"VGK",vs:"NYI",m:"1+ assist",o:-135,c:-135,my:65,mk:56,r:"W",why:"Pass-first winger on PP1, assist in 8 of his last 10",u:"https://x.com/PointsPerJoe/status/2134067941763149849",at:"5:27 PM",pd:"9:00 PM"},
+{d:"2026-12-19",p:"Arseny Gritsyuk",t:"NJ",vs:"BOS",m:"1+ point",o:-110,my:70,mk:48,why:"Points in 9 of his last 10, including all of his last 5",u:"https://x.com/PointsPerJoe/status/2134317505841639653",at:"9:58 AM",pd:"11:00 AM"},
 ];
