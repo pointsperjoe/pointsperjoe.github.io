@@ -66,8 +66,8 @@ window.PICKS = [
 {d:"2026-12-19",p:"Cole Hutson",t:"WSH",vs:"STL",m:"1+ point",o:-195,my:72,mk:59,r:"W",why:"Top power-play D in good form",u:"https://x.com/PointsPerJoe/status/2134379532824064246",at:"2:05 PM",pd:"6:00 PM"},
 {d:"2026-12-19",p:"Will Smith",t:"SJ",vs:"VAN",m:"1+ point",o:-170,my:73,mk:57,r:"W",why:"Points in all of his last 5",u:"https://x.com/PointsPerJoe/status/2134379532824064246",at:"2:05 PM",pd:"9:00 PM"},
 {d:"2026-12-19",p:"Ivar Stenberg",t:"SJ",vs:"VAN",m:"1+ point",o:-185,my:81,mk:59,r:"W",why:"Points in 10 straight on Celebrini's line",u:"https://x.com/PointsPerJoe/status/2134379532824064246",at:"2:05 PM",pd:"9:00 PM"},
-{d:"2026-12-20",p:"Rasmus Dahlin",t:"BUF",vs:"LA",m:"1+ assist",o:-140,my:70,mk:55,why:"Buffalo's PP1 QB vs. a goalie making his debut",u:"https://x.com/PointsPerJoe/status/2134768396319523110",at:"3:50 PM",pd:"5:00 PM"},
-{d:"2026-12-20",p:"Evan Bouchard",t:"EDM",vs:"ANA",m:"1+ assist",o:-175,my:76,mk:60,why:"Edmonton's PP1 QB, assists in 8 of 10",u:"https://x.com/PointsPerJoe/status/2134768396319523110",at:"3:50 PM",pd:"6:00 PM"},
-{d:"2026-12-20",p:"Arseny Gritsyuk",t:"NJ",vs:"NSH",m:"1+ point",o:105,my:71,mk:49,why:"Points in 9 of 10, Nashville starts backup Annunen",u:"https://x.com/PointsPerJoe/status/2134768396319523110",at:"3:50 PM",pd:"6:00 PM"},
-{d:"2026-12-20",p:"Mika Zibanejad",t:"NYR",vs:"NYI",m:"1+ point",o:-135,my:68,mk:55,why:"Points in all of his last 5 on PP1",u:"https://x.com/PointsPerJoe/status/2134768396319523110",at:"3:50 PM",pd:"6:00 PM"},
+{d:"2026-12-20",p:"Rasmus Dahlin",t:"BUF",vs:"LA",m:"1+ assist",o:-140,c:-140,my:70,mk:55,r:"L",why:"Buffalo's PP1 QB vs. a goalie making his debut",u:"https://x.com/PointsPerJoe/status/2134768396319523110",at:"3:50 PM",pd:"5:00 PM"},
+{d:"2026-12-20",p:"Evan Bouchard",t:"EDM",vs:"ANA",m:"1+ assist",o:-175,c:-175,my:76,mk:60,r:"W",why:"Edmonton's PP1 QB, assists in 8 of 10",u:"https://x.com/PointsPerJoe/status/2134768396319523110",at:"3:50 PM",pd:"6:00 PM"},
+{d:"2026-12-20",p:"Arseny Gritsyuk",t:"NJ",vs:"NSH",m:"1+ point",o:105,c:105,my:71,mk:49,r:"L",why:"Points in 9 of 10, Nashville starts backup Annunen",u:"https://x.com/PointsPerJoe/status/2134768396319523110",at:"3:50 PM",pd:"6:00 PM"},
+{d:"2026-12-20",p:"Mika Zibanejad",t:"NYR",vs:"NYI",m:"1+ point",o:-135,c:-135,my:68,mk:55,r:"L",why:"Points in all of his last 5 on PP1",u:"https://x.com/PointsPerJoe/status/2134768396319523110",at:"3:50 PM",pd:"6:00 PM"},
 ];
