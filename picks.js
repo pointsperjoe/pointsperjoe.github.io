@@ -70,4 +70,8 @@ window.PICKS = [
 {d:"2026-12-20",p:"Evan Bouchard",t:"EDM",vs:"ANA",m:"1+ assist",o:-175,c:-175,my:76,mk:60,r:"W",why:"Edmonton's PP1 QB, assists in 8 of 10",u:"https://x.com/PointsPerJoe/status/2134768396319523110",at:"3:50 PM",pd:"6:00 PM"},
 {d:"2026-12-20",p:"Arseny Gritsyuk",t:"NJ",vs:"NSH",m:"1+ point",o:105,c:105,my:71,mk:49,r:"L",why:"Points in 9 of 10, Nashville starts backup Annunen",u:"https://x.com/PointsPerJoe/status/2134768396319523110",at:"3:50 PM",pd:"6:00 PM"},
 {d:"2026-12-20",p:"Mika Zibanejad",t:"NYR",vs:"NYI",m:"1+ point",o:-135,c:-135,my:68,mk:55,r:"L",why:"Points in all of his last 5 on PP1",u:"https://x.com/PointsPerJoe/status/2134768396319523110",at:"3:50 PM",pd:"6:00 PM"},
+{d:"2026-12-21",p:"Seth Jones",t:"FLA",vs:"STL",m:"1+ point",o:-145,my:72,mk:56,r:"W",why:"St. Louis starts Binnington, Jones has points in 8 of 10",u:"https://x.com/PointsPerJoe/status/2135151942259130665",at:"5:14 PM",pd:"6:00 PM"},
+{d:"2026-12-21",p:"Aleksander Barkov",t:"FLA",vs:"STL",m:"1+ point",o:-205,my:77,mk:62,r:"W",why:"Points in all of his last 5, faces Binnington",u:"https://x.com/PointsPerJoe/status/2135151942259130665",at:"5:14 PM",pd:"6:00 PM"},
+{d:"2026-12-21",p:"Clayton Keller",t:"UTA",vs:"VAN",m:"1+ assist",o:-144,r:"L",why:"Joe's pick: assists in 65% of games, vs. Merilainen",u:"https://x.com/PointsPerJoe/status/2135151942259130665",at:"5:14 PM",pd:"8:00 PM"},
+{d:"2026-12-21",p:"Jackson Blake",t:"CAR",vs:"VGK",m:"1+ point",o:-145,my:70,mk:55,r:"W",why:"Points in 8 of 10 on Carolina's PP1",u:"https://x.com/PointsPerJoe/status/2135151942259130665",at:"5:14 PM",pd:"9:00 PM"},
 ];
