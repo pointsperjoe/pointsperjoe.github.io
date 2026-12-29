@@ -88,4 +88,8 @@ window.PICKS = [
 {d:"2026-12-28",p:"Seth Jones",t:"FLA",vs:"NSH",m:"1+ point",o:-111,mk:53,r:"W",why:"Florida expected to score most",u:"https://x.com/PointsPerJoe/status/2137623094282055982",at:"12:53 PM",pd:"6:00 PM"},
 {d:"2026-12-28",p:"Will Smith",t:"SJ",vs:"WPG",m:"1+ point",o:-135,mk:57,r:"W",why:"Stenberg's PP1 linemate",u:"https://x.com/PointsPerJoe/status/2137623094282055982",at:"12:53 PM",pd:"6:00 PM"},
 {d:"2026-12-28",p:"Ivar Stenberg",t:"SJ",vs:"WPG",m:"1+ point",o:-133,mk:57,r:"L",why:"Hot Sharks PP1 vs Winnipeg",u:"https://x.com/PointsPerJoe/status/2137623094282055982",at:"12:53 PM",pd:"6:00 PM"},
+{d:"2026-12-29",p:"Seth Jarvis",t:"CAR",vs:"PIT",m:"1+ point",o:-135,my:67,mk:56,why:"PP1 on the slate's top-scoring team",u:"https://x.com/PointsPerJoe/status/2138042329898557935",at:"4:39 PM",pd:"6:00 PM"},
+{d:"2026-12-29",p:"Mitch Marner",t:"VGK",vs:"CHI",m:"1+ assist",o:-140,my:72,mk:58,why:"Elite playmaker vs a bottom-tier goalie",u:"https://x.com/PointsPerJoe/status/2138042329898557935",at:"4:39 PM",pd:"7:00 PM"},
+{d:"2026-12-29",p:"Will Smith",t:"SJ",vs:"CGY",m:"1+ point",o:-145,my:77,mk:58,why:"Points in 10 straight on Celebrini's line",u:"https://x.com/PointsPerJoe/status/2138042329898557935",at:"4:39 PM",pd:"7:00 PM"},
+{d:"2026-12-29",p:"Ivar Stenberg",t:"SJ",vs:"CGY",m:"1+ point",o:-170,my:72,mk:58,why:"Top line and PP1 with Smith",u:"https://x.com/PointsPerJoe/status/2138042329898557935",at:"4:39 PM",pd:"7:00 PM"},
 ];
