@@ -83,4 +83,9 @@ window.PICKS = [
 {d:"2026-12-26",p:"Arseny Gritsyuk",t:"NJ",vs:"BUF",m:"1+ point",o:-105,c:-105,my:61,mk:48,r:"W",why:"Near even money against Buffalo's softer goalie",u:"https://x.com/PointsPerJoe/status/2136947629590544837",at:"4:09 PM",pd:"6:00 PM"},
 {d:"2026-12-26",p:"Lane Hutson",t:"MTL",vs:"TOR",m:"1+ point",o:-160,c:-160,my:70,mk:58,r:"W",why:"Runs the top power play at home with a B matchup",u:"https://x.com/PointsPerJoe/status/2136947629590544837",at:"4:09 PM",pd:"6:00 PM"},
 {d:"2026-12-26",p:"Will Smith",t:"SJ",vs:"VGK",m:"1+ point",o:-140,c:-140,my:69,mk:56,r:"W",why:"Top line and top power play with Celebrini, on an 8-game point streak",u:"https://x.com/PointsPerJoe/status/2136947629590544837",at:"4:09 PM",pd:"9:00 PM"},
+{d:"2026-12-28",p:"Mitch Marner",t:"VGK",vs:"MIN",m:"1+ assist",o:-135,mk:57,r:"W",why:"Pass-first star; 1:00 PM puck drop",u:"https://x.com/PointsPerJoe/status/2137623094282055982",at:"12:53 PM",pd:"1:00 PM"},
+{d:"2026-12-28",p:"Zach Benson",t:"BUF",vs:"DET",m:"1+ point",o:-174,mk:64,r:"W",why:"Buffalo at home vs Detroit",u:"https://x.com/PointsPerJoe/status/2137623094282055982",at:"12:53 PM",pd:"6:00 PM"},
+{d:"2026-12-28",p:"Seth Jones",t:"FLA",vs:"NSH",m:"1+ point",o:-111,mk:53,r:"W",why:"Florida expected to score most",u:"https://x.com/PointsPerJoe/status/2137623094282055982",at:"12:53 PM",pd:"6:00 PM"},
+{d:"2026-12-28",p:"Will Smith",t:"SJ",vs:"WPG",m:"1+ point",o:-135,mk:57,r:"W",why:"Stenberg's PP1 linemate",u:"https://x.com/PointsPerJoe/status/2137623094282055982",at:"12:53 PM",pd:"6:00 PM"},
+{d:"2026-12-28",p:"Ivar Stenberg",t:"SJ",vs:"WPG",m:"1+ point",o:-133,mk:57,r:"L",why:"Hot Sharks PP1 vs Winnipeg",u:"https://x.com/PointsPerJoe/status/2137623094282055982",at:"12:53 PM",pd:"6:00 PM"},
 ];
