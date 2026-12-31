@@ -96,4 +96,6 @@ window.PICKS = [
 {d:"2026-12-30",p:"Seth Jones",t:"FLA",vs:"BUF",m:"1+ point",o:-175,c:-175,my:74,mk:58,r:"L",why:"PP1 quarterback, points in 9 of last 10",u:"https://x.com/PointsPerJoe/status/2138409638110642198",at:"4:59 PM",pd:"6:00 PM"},
 {d:"2026-12-30",p:"Zach Benson",t:"BUF",vs:"FLA",m:"1+ point",o:-165,c:-165,my:70,mk:58,r:"W",why:"Hot on Buffalo's top line and PP1",u:"https://x.com/PointsPerJoe/status/2138409638110642198",at:"4:59 PM",pd:"6:00 PM"},
 {d:"2026-12-30",p:"Jordan Eberle",t:"SEA",vs:"VAN",m:"1+ point",o:-130,c:-130,my:69,mk:55,r:"W",why:"Top line and PP1 vs weak Vancouver goaltending",u:"https://x.com/PointsPerJoe/status/2138409638110642198",at:"4:59 PM",pd:"8:30 PM"},
+{d:"2026-12-31",p:"Lane Hutson",t:"MTL",vs:"TB",m:"1+ point",o:-155,my:74,mk:58,why:"Points in 9 of 10, runs Montreal's top PP",u:"https://x.com/PointsPerJoe/status/2138699279866941740",at:"12:10 PM",pd:"1:00 PM"},
+{d:"2026-12-31",p:"Seth Jarvis",t:"CAR",vs:"DET",m:"1+ point",o:-135,my:69,mk:56,why:"Points in 5 straight on Carolina's top PP",u:"https://x.com/PointsPerJoe/status/2138699279866941740",at:"12:10 PM",pd:"1:00 PM"},
 ];
