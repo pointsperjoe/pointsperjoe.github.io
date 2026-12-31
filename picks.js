@@ -92,8 +92,8 @@ window.PICKS = [
 {d:"2026-12-29",p:"Mitch Marner",t:"VGK",vs:"CHI",m:"1+ assist",o:-140,c:-135,my:72,mk:58,r:"W",why:"Elite playmaker vs a bottom-tier goalie",u:"https://x.com/PointsPerJoe/status/2138042329898557935",at:"4:39 PM",pd:"7:00 PM"},
 {d:"2026-12-29",p:"Will Smith",t:"SJ",vs:"CGY",m:"1+ point",o:-145,c:-165,my:77,mk:58,r:"W",why:"Points in 10 straight on Celebrini's line",u:"https://x.com/PointsPerJoe/status/2138042329898557935",at:"4:39 PM",pd:"7:00 PM"},
 {d:"2026-12-29",p:"Ivar Stenberg",t:"SJ",vs:"CGY",m:"1+ point",o:-170,c:-150,my:72,mk:58,r:"W",why:"Top line and PP1 with Smith",u:"https://x.com/PointsPerJoe/status/2138042329898557935",at:"4:39 PM",pd:"7:00 PM"},
-{d:"2026-12-30",p:"Aleksander Barkov",t:"FLA",vs:"BUF",m:"1+ point",o:-195,my:82,mk:63,why:"Points in 10 straight, top line and PP1",u:"https://x.com/PointsPerJoe/status/2138409638110642198",at:"4:59 PM",pd:"6:00 PM"},
-{d:"2026-12-30",p:"Seth Jones",t:"FLA",vs:"BUF",m:"1+ point",o:-175,my:74,mk:58,why:"PP1 quarterback, points in 9 of last 10",u:"https://x.com/PointsPerJoe/status/2138409638110642198",at:"4:59 PM",pd:"6:00 PM"},
-{d:"2026-12-30",p:"Zach Benson",t:"BUF",vs:"FLA",m:"1+ point",o:-165,my:70,mk:58,why:"Hot on Buffalo's top line and PP1",u:"https://x.com/PointsPerJoe/status/2138409638110642198",at:"4:59 PM",pd:"6:00 PM"},
-{d:"2026-12-30",p:"Jordan Eberle",t:"SEA",vs:"VAN",m:"1+ point",o:-130,my:69,mk:55,why:"Top line and PP1 vs weak Vancouver goaltending",u:"https://x.com/PointsPerJoe/status/2138409638110642198",at:"4:59 PM",pd:"8:30 PM"},
+{d:"2026-12-30",p:"Aleksander Barkov",t:"FLA",vs:"BUF",m:"1+ point",o:-195,c:-195,my:82,mk:63,r:"W",why:"Points in 10 straight, top line and PP1",u:"https://x.com/PointsPerJoe/status/2138409638110642198",at:"4:59 PM",pd:"6:00 PM"},
+{d:"2026-12-30",p:"Seth Jones",t:"FLA",vs:"BUF",m:"1+ point",o:-175,c:-175,my:74,mk:58,r:"L",why:"PP1 quarterback, points in 9 of last 10",u:"https://x.com/PointsPerJoe/status/2138409638110642198",at:"4:59 PM",pd:"6:00 PM"},
+{d:"2026-12-30",p:"Zach Benson",t:"BUF",vs:"FLA",m:"1+ point",o:-165,c:-165,my:70,mk:58,r:"W",why:"Hot on Buffalo's top line and PP1",u:"https://x.com/PointsPerJoe/status/2138409638110642198",at:"4:59 PM",pd:"6:00 PM"},
+{d:"2026-12-30",p:"Jordan Eberle",t:"SEA",vs:"VAN",m:"1+ point",o:-130,c:-130,my:69,mk:55,r:"W",why:"Top line and PP1 vs weak Vancouver goaltending",u:"https://x.com/PointsPerJoe/status/2138409638110642198",at:"4:59 PM",pd:"8:30 PM"},
 ];
